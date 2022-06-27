@@ -1,5 +1,8 @@
 # 6.1 3D Model of subsystems
   continuous movement
+![Capture](https://user-images.githubusercontent.com/104896427/175924809-72fa0a32-6bf7-45db-96cb-dff9e1dbddfe.PNG)
+
+
   Accepting unit
   Indicating unit
 ## 6.2 Marble machine assembled
